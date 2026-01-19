@@ -18,7 +18,7 @@ RUN update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-12 100 \
 
 WORKDIR /app
 
-RUN wget https://raw.githubusercontent.com/YoshitakaMo/localcolabfold/main/install_colabbatch_linux.sh \
+RUN wget https://raw.githubusercontent.com/YoshitakaMo/localcolabfold/refs/heads/main/v1.5.5_old_installers/install_colabbatch_linux.sh \
     && chmod +x install_colabbatch_linux.sh \
     && bash install_colabbatch_linux.sh
 
